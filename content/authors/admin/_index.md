@@ -133,6 +133,8 @@ I have a strong interest in fitness, and in my leisure time, I engage in long-di
 ## <i class="fa fa-fw fa-rss "></i> Recent News ##
 
 <ul style="width: auto; height: 300px; overflow: auto">
+  <li> <b>[Jun, 2026]</b>. Our paper <a href="https://dl.acm.org/doi/full/10.1145/3797248.3816188">Toward Sustainable Computing with FPGAs and Chiplets</a> was presented in <a href="https://www.igscc.org/">IGSC 2026</a>! </li>
+
   <li> <b>[Nov, 2025]</b>. Our paper <a href="https://arxiv.org/pdf/2509.07396?">Toward Lifelong-Sustainable Electronic-Photonic AI Systems via Extreme Efficiency, Reconfigurability, and Robustness</a> was presented in <a href="https://www.iccd-conf.com/">ICCD 2025</a>! </li>
   
   <li> <b>[Jun, 2025]</b>. Our invited review paper <a href="https://people.ece.umn.edu/users/sachin/conf/dac25.pdf">EDA for Heterogeneous Integration</a> was presented in <a href="https://www.dac.com/">DAC 2025</a>! </li>
